@@ -1,0 +1,13 @@
+.logo1{
+    width: 10%;
+    border: 2px hidden black;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); 
+    vertical-align: middle;
+    display: flexbox;
+}
+
+b{
+    color: #0f9fed;
+    cursor: pointer;
+}
